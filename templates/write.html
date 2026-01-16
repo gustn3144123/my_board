@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <div id="board">
+        <a href="/"><strong>BOARD</strong></a>
+    </div>
+    
+    <form action="/write" method="post">
+        <p><input type="text" name="title" class="title_input" placeholder="제목을 입력하세요 (50자 이하)"></p>
+        <p><textarea type="text" name="content" class="content_input" placeholder="내용을 입력하세요 (1000자 이하)"></textarea></p>
+        <div class="input_container">
+            <p><input type="text" name="name" class="name_input" placeholder="사용자명을 입력하세요 "></p>
+            <p><input type="password" name="password" class="password_input" placeholder="비밀번호 (10자 이하)"></p>
+        </div>
+        <p><button>완료</button></p>
+    </form> 
+
+
+
+</body> 
+
+</html>

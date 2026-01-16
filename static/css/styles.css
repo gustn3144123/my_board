@@ -1,0 +1,109 @@
+body {
+    background-color: rgb(255, 255, 255);
+    width: 70%;
+    margin: auto;
+    text-align: center;
+
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: auto;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    align-items: center;
+}
+
+
+table {
+    margin: auto;
+    text-align: center;
+    width: 100%;
+
+}
+
+.table_main {
+    border-top: 2px solid rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(171, 171, 171);
+
+}
+
+.td_title {
+    text-align: left !important;
+    width: 55%;
+
+}
+
+.table_tr {
+    background-color: white;
+    border-bottom: 1px solid rgb(171, 171, 171);
+}
+
+.table_tr:hover {
+    background-color: rgb(235, 234, 234);
+}
+
+th {
+    padding: 7.5px;
+}
+
+td,
+tr {
+    padding: 11px;
+}
+
+#board {
+    font-size: 2rem;
+
+}
+
+#search_way {
+    width: 120px;
+    padding: 10px;
+}
+
+#search_input {
+    width: 550px;
+    padding: 10px
+}
+
+a {
+    text-decoration-line: none;
+    color: black;
+}
+
+button {
+    border-radius: 10%;
+    border: 0;
+    background-color: black;
+    color: white;
+    width: 70px;
+    height: 40px;
+}
+
+.input_container {
+    display: flex;
+    width: 80%;
+    margin-left: 100px;
+    gap: 10px;
+}
+
+.name_input, .password_input {
+    padding: 10px;
+}
+
+
+.title_input {
+    width: 80%;
+    padding: 10px;
+
+}
+
+.content_input {
+    width: 80%;
+    height: 50vh;
+    padding: 10px;
+    resize: none;
+}

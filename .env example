@@ -1,0 +1,5 @@
+아래와 같이 .env 파일을 만들어야 동작합니다
+
+DB_HOST=db
+DB_USER=root
+DB_PASSWORD=본인이 원하는 패스워드 입력

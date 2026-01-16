@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <div id="board">
+        <a href="/"><strong>BOARD</strong></a>
+    </div>
+    
+
+  
+    <form action="/delete/{{no}}" method="post">
+        <p><input type="password" name="password" placeholder="비밀번호를 입력하세요"></p>
+        <p><button>완료</button></p>
+    </form>
+   

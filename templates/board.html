@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <div id="main">
+        <a href="/" id="board"><strong>BOARD</strong></a>
+    </div>
+    
+
+    <table style="border-collapse: collapse;">
+        <thead>
+            <tr class="table_main">
+                <th>번호</th>
+                <th>제목</th>
+                <th>작성자</th>
+                <th>시간</th>
+            </tr>
+        </thead>
+        {% for data in result %}
+        <tbody>
+            <tr class="table_tr">
+                <td>{{data[0]}}</td>
+                <td>
+                    <a href="/view/{{data[0]}}">{{data[1]}}</a>
+                </td>
+                <td>{{data[2]}}</td>
+                <td>{{data[3]}}</td>
+            </tr>
+        </tbody>
+        {% endfor %}
+
+
+    </table>
+</body>
+
+</html>

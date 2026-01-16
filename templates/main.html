@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+
+</head>
+
+<body>
+    <div>
+        <a href="/" id="board"><strong>BOARD</strong></a>
+    </div>
+    
+
+    <div class="main">
+        <form action="/board" method="get">
+            <select name="search_way" id="search_way">
+                <option value="search_all">제목 + 내용</option>
+                <option value="search_title">제목</option>
+                <option value="search_content">내용</option>
+            </select>
+            <input type="text" name="search" id="search_input" placeholder="검색 내용을 입력하세요">
+            <button id="search_button">검색</button>
+        </form>
+
+
+        <form action="/write">
+            <button id="search_button">글 쓰기</button>
+        </form>
+    </div>
+
+    <table style="border-collapse: collapse;">
+        <thead>
+            <tr class="table_main">
+                <th>no</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for data in datas %}
+            <tr class="table_tr">
+                <td>{{data[0]}}</td>
+                <td class="td_title">
+                    <a href="/view/{{data[0]}}">{{data[1]}}</a>
+                </td>
+                <td>{{data[2]}}</td>
+                <td>{{data[3]}}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+</body>
+
+</html>

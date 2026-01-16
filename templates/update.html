@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <div id="board">
+        <a href="/"><strong>BOARD</strong></a>
+    </div>
+    
+
+    {% for data in datas %}
+    <form action="/update/{{no}}" method="post">
+        <p><input type="text" name="title" class="title_input" value="{{data[0]}}"></p>
+        <p><textarea name="content" class="content_input" >{{data[1]}}</textarea></p>
+        <p><input type="password" name="password" placeholder="비밀번호를 입력하세요"></p>
+        <p><input type="hidden" name="no" value="{{no}}"></p>
+        <p><input type="submit" value="완료"></p>
+    </form>
+    {% endfor %}
+
+
+
+</body>
+
+</html>

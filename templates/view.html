@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="board">
+        <a href="/"><strong>BOARD</strong></a>
+    </div>
+
+    <!--  datas 순서 title, name, date, content   -->
+    {% for data in datas %}
+    <p><input type="text" name="title" class="title_input" value="{{data[0]}}" readonly></p>
+    <p><textarea name="content" class="content_input" readonly>{{data[3]}}</textarea></p>
+    {{data[1]}}
+    {{data[2]}}
+    {% endfor %}
+    <a href="/update/{{no}}"><button>수정</button></a>
+    <a href="/delete/{{no}}"><button>삭제</button></a>
+
+</body>
+
+</html>
